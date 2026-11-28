@@ -1,0 +1,26 @@
+FrameWidgetClass DAFVoiceSpeakersRoot {
+ position 28 226
+ size 260 142
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ visible 1
+ ignorepointer 1
+ {
+  GridSpacerWidgetClass Shadow { ignorepointer 1 color 0 0 0 0.2400 position 4 4 size 256 138 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Surface { ignorepointer 1 color 0.0120 0.0190 0.0270 0.7600 position 0 0 size 256 138 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Accent { ignorepointer 1 color 0.1059 0.7059 0.7882 1 position 0 0 size 4 138 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  TextWidgetClass VoiceLabel {
+   ignorepointer 1 color 0.1059 0.7059 0.7882 1 position 14 8 size 228 18
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "VOICE COMMS"
+   "exact text" 1 "exact text size" 14 "text halign" left "text valign" center
+  }
+  GridSpacerWidgetClass Divider { ignorepointer 1 color 1 1 1 0.1200 position 14 30 size 228 1 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  MultilineTextWidgetClass VoiceSpeakersText {
+   ignorepointer 1 color 0.9200 0.9500 0.9700 1 position 14 37 size 228 91
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text ""
+   "exact text" 1 "exact text size" 17 "text halign" left "text valign" top
+  }
+ }
+}

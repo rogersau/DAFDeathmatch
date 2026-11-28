@@ -1,0 +1,245 @@
+FrameWidgetClass PlayerCountRoot {
+ position 28 88
+ size 304 126
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ {
+  GridSpacerWidgetClass Shadow {
+   ignorepointer 1
+   visible 1
+   color 0 0 0 0.2600
+   position 4 4
+   size 300 122
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   Columns 1
+   Rows 1
+  }
+  GridSpacerWidgetClass Surface {
+   ignorepointer 1
+   visible 1
+   color 0.0120 0.0190 0.0270 0.9000
+   position 0 0
+   size 300 122
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   Columns 1
+   Rows 1
+  }
+  GridSpacerWidgetClass Accent {
+   ignorepointer 1
+   visible 1
+   color 0.1059 0.7059 0.7882 1
+   position 0 0
+   size 4 122
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   Columns 1
+   Rows 1
+  }
+  TextWidgetClass MatchLabel {
+   ignorepointer 1
+   color 0.1059 0.7059 0.7882 1
+   position 16 8
+   size 268 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "MATCH STATUS"
+   "exact text" 1
+   "exact text size" 15
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass PlayerCount {
+   ignorepointer 1
+   color 1 1 1 1
+   position 16 27
+   size 268 31
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "0 PLAYERS ONLINE"
+   "exact text" 1
+   "exact text size" 22
+   "text halign" left
+   "text valign" center
+  }
+  GridSpacerWidgetClass Divider {
+   ignorepointer 1
+   visible 1
+   color 1 1 1 0.1200
+   position 16 62
+   size 268 1
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   Columns 1
+   Rows 1
+  }
+  ImageWidgetClass KillsIcon {
+   ignorepointer 1
+   color 0.1059 0.7059 0.7882 1
+   position 16 69
+   size 28 28
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   fixaspect fixwidth
+   image0 "DAFDeathmatch/assets/icons/kills.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+   "clamp mode" clamp
+   filter 1
+  }
+  TextWidgetClass KillsCount {
+   ignorepointer 1
+   color 1 1 1 1
+   position 49 68
+   size 48 30
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "0"
+   "exact text" 1
+   "exact text size" 21
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass KillsLabel {
+   ignorepointer 1
+   color 0.6500 0.6900 0.7300 1
+   position 49 94
+   size 48 16
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "KILLS"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" left
+   "text valign" center
+  }
+  ImageWidgetClass DeathsIcon {
+   ignorepointer 1
+   color 0.9255 0.3608 0.3333 1
+   position 108 69
+   size 28 28
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   fixaspect fixwidth
+   image0 "DAFDeathmatch/assets/icons/deaths.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+   "clamp mode" clamp
+   filter 1
+  }
+  TextWidgetClass DeathsCount {
+   ignorepointer 1
+   color 1 1 1 1
+   position 141 68
+   size 48 30
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "0"
+   "exact text" 1
+   "exact text size" 21
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass DeathsLabel {
+   ignorepointer 1
+   color 0.6500 0.6900 0.7300 1
+   position 141 94
+   size 56 16
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "DEATHS"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" left
+   "text valign" center
+  }
+  GridSpacerWidgetClass StatsDivider {
+   ignorepointer 1
+   visible 1
+   color 1 1 1 0.1200
+   position 202 70
+   size 1 39
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   Columns 1
+   Rows 1
+  }
+  TextWidgetClass SeasonLabel {
+   ignorepointer 1
+   color 0.9255 0.8235 0.3137 1
+   position 214 70
+   size 70 16
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "SEASON"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" left
+   "text valign" center
+  }
+  MultilineTextWidgetClass SeasonStats {
+   ignorepointer 1
+   color 0.8600 0.8800 0.9000 1
+   position 214 87
+   size 82 32
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "0 PTS"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" left
+   "text valign" center
+  }
+ }
+}

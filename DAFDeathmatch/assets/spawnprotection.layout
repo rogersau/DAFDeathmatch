@@ -1,0 +1,25 @@
+FrameWidgetClass SpawnProtectionRoot {
+ position 0 94
+ size 420 42
+ halign center_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ {
+  GridSpacerWidgetClass Shadow { ignorepointer 1 color 0 0 0 0.2600 position 3 3 size 417 39 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Surface { ignorepointer 1 color 0.0157 0.0902 0.1255 0.9200 position 0 0 size 417 39 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Accent { ignorepointer 1 color 0.1059 0.7059 0.7882 1 position 0 0 size 5 39 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  TextWidgetClass ShieldMark {
+   ignorepointer 1 color 0.1059 0.7059 0.7882 1 position 16 0 size 30 39
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "+"
+   "exact text" 1 "exact text size" 18 "text halign" center "text valign" center
+  }
+  TextWidgetClass SpawnProtectionText {
+   ignorepointer 1 color 0.9000 0.9700 1 1 position 50 0 size 351 39
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "SPAWN SHIELD  /  MOVE OR ACT TO CANCEL"
+   "exact text" 1 "exact text size" 15 "text halign" left "text valign" center
+  }
+ }
+}

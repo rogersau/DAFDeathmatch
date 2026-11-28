@@ -1,0 +1,56 @@
+arena,layout,rotation,standing_trees,conifer_saplings,trees_removed,saplings_removed,trees_left,saplings_left
+A3,Full,active,0,0,0,0,0,0
+Airfield,Full,active,99,52,26,0,73,52
+Airfield,Control apron,active,11,4,0,0,11,4
+Airfield,Fuel road,active,54,29,13,0,41,29
+Alakit,Full,active,150,29,39,0,111,29
+Athena2,Full,active,26,15,0,0,26,15
+AthenaResearch,Full,active,799,323,208,0,591,323
+AthenaResearch,Research courtyards,active,55,52,9,0,46,52
+AthenaResearch,Entrance yard,active,457,187,139,0,318,187
+BK-L01,Full,active,87,93,0,0,87,93
+BK-L02,Full,active,47,30,13,0,34,30
+BK-L16,Full,active,181,53,47,0,134,53
+BK-L16,Barracks lane,active,33,20,7,0,26,20
+BK-M06,Full,active,41,34,11,0,30,34
+BK-T07,Full,active,64,33,17,0,47,33
+BK-T08,Full,active,0,0,0,0,0,0
+Brensk,Full,active,122,48,32,0,90,48
+BrenskRailwayStation,Full,active,248,27,65,0,183,27
+BrenskRailwayStation,Freight yard,active,52,7,11,0,41,7
+ChemicalFactory,Full,active,3,8,0,0,3,8
+Hospital,Full,active,20,13,6,0,14,13
+Jalovisko,Full,active,617,228,161,0,456,228
+Jalovisko,Dairy yard,active,58,57,18,0,40,57
+Jalovisko,Barn circuit,active,362,155,99,0,263,155
+Lantia,Full,excluded,0,0,0,0,0,0
+Lubjansk,Full,active,2,3,0,0,2,3
+Norinsk,Full,active,400,141,104,0,296,141
+Norinsk,West works,active,17,26,3,0,14,26
+Norinsk,Factory street,active,179,88,60,0,119,88
+Oilrig,Full,active,0,0,0,0,0,0
+Sawmill,Full,active,5,19,0,0,5,19
+Sawmill,Mill yard,active,3,1,0,0,3,1
+School,Full,active,14,6,4,0,10,6
+SebjanDam,Full,active,31,54,3,0,28,54
+SebjanDam,South works,active,9,15,0,0,9,15
+SebjanFactory,Full,active,183,73,48,0,135,73
+SebjanFactory,Factory courts,active,52,18,6,0,46,18
+SebjanMine,Full,excluded,328,128,7,0,321,128
+SebjanMine,East works,excluded,0,0,0,0,0,0
+SebjanMine,Mine rail yard,excluded,141,64,0,0,141,64
+SebjanRefugeeCamp,Full,active,14,40,1,0,13,40
+Tara,Full,active,37,50,10,0,27,50
+TaraFactory,Full,active,9,18,2,0,7,18
+TaraHarbor,Full,active,26,48,5,0,21,48
+TaraHarbor,Twin halls,active,0,0,0,0,0,0
+TaraHarbor,Dispatch quay,active,8,29,1,0,7,29
+TaraRailwayStation,Full,active,34,26,9,0,25,26
+Uranium,Full,active,102,88,27,0,75,88
+Uranium,West workshops,active,0,4,0,0,0,4
+Uranium,Processing yard,active,6,23,0,0,6,23
+Vorkuta,Full,excluded,357,186,4,0,353,186
+Vorkuta,School block,excluded,22,13,4,0,18,13
+Vorkuta,Apartment blocks,excluded,222,123,4,0,218,123
+VorkutaRefugeeCamp,Full,active,40,53,11,0,29,53
+Warehouses,Full,active,94,11,25,0,69,11

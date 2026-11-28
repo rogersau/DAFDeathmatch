@@ -1,0 +1,25 @@
+FrameWidgetClass RoundTimerRoot {
+ position 0 10
+ size 704 78
+ halign center_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ {
+  GridSpacerWidgetClass Shadow { ignorepointer 1 color 0 0 0 0.2800 position 4 4 size 700 74 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Surface { ignorepointer 1 color 0.0120 0.0190 0.0270 0.8400 position 0 0 size 700 74 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass TopAccent { ignorepointer 1 color 0.1059 0.7059 0.7882 1 position 0 0 size 700 3 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  TextWidgetClass LiveLabel {
+   ignorepointer 1 color 0.1059 0.7059 0.7882 1 position 12 5 size 676 20
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "LIVE MATCH"
+   "exact text" 1 "exact text size" 16 "text halign" center "text valign" center
+  }
+  MultilineTextWidgetClass RoundTimer {
+   ignorepointer 1 color 1 1 1 1 position 12 26 size 676 45
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text ""
+   "exact text" 1 "exact text size" 19 wrap 1 "text halign" center "text valign" center
+  }
+ }
+}

@@ -1,0 +1,24 @@
+FrameWidgetClass SpawnProtectionMarkerRoot {
+ visible 1
+ ignorepointer 1
+ position 0 0
+ size 0.04 0.07
+ halign left_ref
+ valign top_ref
+ {
+  ImageWidgetClass SpawnProtectionShield {
+   visible 1
+   ignorepointer 1
+   color 0.12 0.62 1 1
+   position 0 0
+   size 1 1
+   fixaspect fixheight
+   image0 "DAFDeathmatch/assets/icons/spawn_protection_shield.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+   "clamp mode" clamp
+   filter 1
+  }
+ }
+}

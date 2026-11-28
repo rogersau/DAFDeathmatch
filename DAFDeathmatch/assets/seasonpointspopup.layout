@@ -1,0 +1,25 @@
+FrameWidgetClass SeasonPointsPopupRoot {
+ ignorepointer 1
+ position 0 -180
+ size 360 46
+ halign center_ref
+ valign center_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ {
+  GridSpacerWidgetClass Shadow { ignorepointer 1 color 0 0 0 0.3000 position 4 4 size 356 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Surface { ignorepointer 1 color 0.0120 0.0190 0.0270 0.8600 position 0 0 size 356 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Accent { ignorepointer 1 color 0.9255 0.8235 0.3137 1 position 0 0 size 4 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  TextWidgetClass SeasonPointsShadowLeft { visible 0 ignorepointer 1 color 0 0 0 1 position 0 0 size 356 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "+5" }
+  TextWidgetClass SeasonPointsShadowRight { visible 0 ignorepointer 1 color 0 0 0 1 position 0 0 size 356 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "+5" }
+  TextWidgetClass SeasonPointsShadowTop { visible 0 ignorepointer 1 color 0 0 0 1 position 0 0 size 356 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "+5" }
+  TextWidgetClass SeasonPointsShadowBottom { visible 0 ignorepointer 1 color 0 0 0 1 position 0 0 size 356 42 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "+5" }
+  TextWidgetClass SeasonPointsText {
+   ignorepointer 1 color 0.9255 0.8235 0.3137 1 position 14 0 size 328 42
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "+5 SEASON POINTS"
+   "exact text" 1 "exact text size" 20 "text halign" center "text valign" center
+  }
+ }
+}

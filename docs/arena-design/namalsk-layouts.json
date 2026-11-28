@@ -1,0 +1,4106 @@
+{
+  "world": "Namalsk",
+  "status": "Design proposals for playtest",
+  "coordinates": "XYZ metres above sea level; boundsXZ = west, south, east, north. Route paths are X,Z in metres.",
+  "coverage": "Real server collision and AI path queries; no player traversal or PvP balance sign-off.",
+  "population": "Connected real players. Below two use existing warmup. Existing maximums and exclusions apply. For a scaling prototype, admit the first tier at its opens value even where the old full-map minimum is higher. Keep the duel and Winner Stays layout fixed for the set.",
+  "transitions": "Expand immediately. For a shrink, wait 60 seconds below the threshold, then announce a 30-second warning and stop using outgoing spawns. Cancel if population recovers. At closure move stranded living players to an uncontested retained spawn before placing barriers, with health, gear and score intact. Defer closure if no safe landing exists.",
+  "arenas": {
+    "SebjanMine": {
+      "rotation": "excluded",
+      "parent": {
+        "center": [
+          5024,
+          0,
+          8064
+        ],
+        "radius": 245,
+        "xSize": 304,
+        "zSize": 384
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 28,
+      "brief": [
+        "Reserve design for the excluded circular mine. Use the east plant and hall, distinct from the active Uranium west workshop cut.",
+        "Open the eastern rail works next. Avoid putting this arena and Uranium back to back.",
+        "Walk the east works and west workshops as separate fights before enabling both in rotation."
+      ],
+      "fullOpens": 14,
+      "stages": [
+        {
+          "label": "East works",
+          "opens": 2,
+          "boundsXZ": [
+            4970,
+            7986,
+            5104,
+            8084
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4976,
+                50.08,
+                8000
+              ],
+              "source": "survey",
+              "coverDirections": 3
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                5000,
+                50.09,
+                8024
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4976,
+                49.96,
+                8024
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                5032,
+                49.1,
+                8064
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                5064,
+                49.32,
+                8064
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                4992,
+                47.0,
+                8056
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 92,
+              "pathXZ": [
+                [
+                  4976,
+                  8000
+                ],
+                [
+                  4984,
+                  8000
+                ],
+                [
+                  4998,
+                  8008
+                ],
+                [
+                  5020,
+                  8058
+                ],
+                [
+                  5032,
+                  8064
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 116,
+              "pathXZ": [
+                [
+                  4976,
+                  8000
+                ],
+                [
+                  4972,
+                  8009
+                ],
+                [
+                  4974,
+                  8050
+                ],
+                [
+                  4976,
+                  8056
+                ],
+                [
+                  4985,
+                  8052
+                ],
+                [
+                  4995,
+                  8052
+                ],
+                [
+                  5032,
+                  8064
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "W",
+              "xz": [
+                4970,
+                8062
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                5104,
+                8020
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "N",
+              "fromM": 5012,
+              "toM": 5062,
+              "object": "cementworks_hall2_grey"
+            }
+          ]
+        },
+        {
+          "label": "Mine rail yard",
+          "opens": 7,
+          "boundsXZ": [
+            4898,
+            7904,
+            5150,
+            8230
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4984,
+                39.61,
+                8104
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                5024,
+                39.23,
+                8104
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4952,
+                49.65,
+                8064
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                5032,
+                39.2,
+                8208
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                5096,
+                39.42,
+                8168
+              ],
+              "source": "survey",
+              "coverDirections": 1
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 148,
+              "pathXZ": [
+                [
+                  4984,
+                  8104
+                ],
+                [
+                  4988,
+                  8111
+                ],
+                [
+                  4994,
+                  8156
+                ],
+                [
+                  4984,
+                  8200
+                ],
+                [
+                  4985,
+                  8202
+                ],
+                [
+                  5032,
+                  8208
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 195,
+              "pathXZ": [
+                [
+                  4984,
+                  8104
+                ],
+                [
+                  5010,
+                  8104
+                ],
+                [
+                  5049,
+                  8108
+                ],
+                [
+                  5064,
+                  8104
+                ],
+                [
+                  5064,
+                  8130
+                ],
+                [
+                  5054,
+                  8185
+                ],
+                [
+                  5044,
+                  8198
+                ],
+                [
+                  5032,
+                  8208
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                4956,
+                8230
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                4898,
+                7980
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "W",
+              "fromM": 8026,
+              "toM": 8043,
+              "object": "zelezne_truby2"
+            },
+            {
+              "edge": "W",
+              "fromM": 7911,
+              "toM": 7938,
+              "object": "seb_near_fac3"
+            },
+            {
+              "edge": "W",
+              "fromM": 7948,
+              "toM": 7975,
+              "object": "seb_near_fac2"
+            },
+            {
+              "edge": "W",
+              "fromM": 8211,
+              "toM": 8224,
+              "object": "seb_watchtower"
+            },
+            {
+              "edge": "E",
+              "fromM": 8129,
+              "toM": 8140,
+              "object": "tr_zatacka"
+            },
+            {
+              "edge": "E",
+              "fromM": 8121,
+              "toM": 8130,
+              "object": "tr_zatacka"
+            }
+          ]
+        }
+      ]
+    },
+    "Airfield": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          6312,
+          0,
+          9424
+        ],
+        "radius": 205,
+        "xSize": 256,
+        "zSize": 320
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 27,
+      "brief": [
+        "Fight around the control block and hangar. Give the hangar door a fast approach and a longer outside wrap behind the control building.",
+        "Open north to the fuel stop before admitting the long runway angles. Keep both ends of the runway out of the small fight.",
+        "Check the tower view over both return routes. If it sees both spawn pockets, move a pocket behind the hangar."
+      ],
+      "fullOpens": 12,
+      "stages": [
+        {
+          "label": "Control apron",
+          "opens": 2,
+          "boundsXZ": [
+            6278,
+            9332,
+            6380,
+            9446
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                6328,
+                20.97,
+                9432
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                6336,
+                20.95,
+                9400
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                6360,
+                22.34,
+                9416
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                6320,
+                20.86,
+                9344
+              ],
+              "source": "survey",
+              "coverDirections": 3
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                6344,
+                20.99,
+                9368
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                6344,
+                21.03,
+                9344
+              ],
+              "source": "survey",
+              "coverDirections": 3
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 99,
+              "pathXZ": [
+                [
+                  6328,
+                  9432
+                ],
+                [
+                  6309,
+                  9400
+                ],
+                [
+                  6305,
+                  9388
+                ],
+                [
+                  6307,
+                  9359
+                ],
+                [
+                  6320,
+                  9344
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 122,
+              "pathXZ": [
+                [
+                  6328,
+                  9432
+                ],
+                [
+                  6334,
+                  9426
+                ],
+                [
+                  6354,
+                  9421
+                ],
+                [
+                  6360,
+                  9392
+                ],
+                [
+                  6352,
+                  9385
+                ],
+                [
+                  6332,
+                  9355
+                ],
+                [
+                  6320,
+                  9344
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                6354,
+                9446
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                6278,
+                9360
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        },
+        {
+          "label": "Fuel road",
+          "opens": 6,
+          "boundsXZ": [
+            6216,
+            9292,
+            6408,
+            9558
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                6344,
+                18.7,
+                9312
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                6344,
+                20.99,
+                9368
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                6376,
+                20.19,
+                9328
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                6336,
+                20.9,
+                9448
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                6336,
+                20.95,
+                9400
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                6360,
+                22.58,
+                9424
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 145,
+              "pathXZ": [
+                [
+                  6344,
+                  9312
+                ],
+                [
+                  6352,
+                  9323
+                ],
+                [
+                  6355,
+                  9332
+                ],
+                [
+                  6354,
+                  9421
+                ],
+                [
+                  6336,
+                  9448
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 165,
+              "pathXZ": [
+                [
+                  6344,
+                  9312
+                ],
+                [
+                  6304,
+                  9352
+                ],
+                [
+                  6306,
+                  9391
+                ],
+                [
+                  6325,
+                  9421
+                ],
+                [
+                  6335,
+                  9426
+                ],
+                [
+                  6336,
+                  9448
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                6244,
+                9558
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                6216,
+                9320
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "Vorkuta": {
+      "rotation": "excluded",
+      "parent": {
+        "center": [
+          6792,
+          0,
+          11236
+        ],
+        "radius": 237,
+        "xSize": 368,
+        "zSize": 296
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 28,
+      "brief": [
+        "Reserve design for the excluded city. Start with the school block and both side streets.",
+        "Add the apartment streets before the full city. Keep this as a separate reserve from the existing School arena.",
+        "Test roof sightlines and whether a second street really bypasses the school entrance before considering rotation."
+      ],
+      "fullOpens": 14,
+      "stages": [
+        {
+          "label": "School block",
+          "opens": 2,
+          "boundsXZ": [
+            6758,
+            11176,
+            6898,
+            11282
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                6864,
+                15.4,
+                11232
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                6840,
+                15.16,
+                11208
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                6888,
+                15.4,
+                11256
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                6792,
+                15.03,
+                11240
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                6784,
+                14.99,
+                11208
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                6816,
+                14.95,
+                11224
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 98,
+              "pathXZ": [
+                [
+                  6864,
+                  11232
+                ],
+                [
+                  6864,
+                  11243
+                ],
+                [
+                  6857,
+                  11247
+                ],
+                [
+                  6839,
+                  11250
+                ],
+                [
+                  6806,
+                  11261
+                ],
+                [
+                  6792,
+                  11240
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 120,
+              "pathXZ": [
+                [
+                  6864,
+                  11232
+                ],
+                [
+                  6827,
+                  11193
+                ],
+                [
+                  6804,
+                  11205
+                ],
+                [
+                  6804,
+                  11226
+                ],
+                [
+                  6792,
+                  11240
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                6858,
+                11282
+              ]
+            },
+            {
+              "edge": "S",
+              "xz": [
+                6798,
+                11176
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "E",
+              "fromM": 11221,
+              "toM": 11246,
+              "object": "vor_apartment_long_1"
+            },
+            {
+              "edge": "S",
+              "fromM": 6769,
+              "toM": 6777,
+              "object": "vor_apartment_long_1"
+            },
+            {
+              "edge": "S",
+              "fromM": 6852,
+              "toM": 6874,
+              "object": "vor_apartment_long_1"
+            }
+          ]
+        },
+        {
+          "label": "Apartment blocks",
+          "opens": 7,
+          "boundsXZ": [
+            6636,
+            11114,
+            6946,
+            11352
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                6792,
+                15.13,
+                11344
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                6824,
+                15.13,
+                11328
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                6736,
+                15.54,
+                11344
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                6680,
+                15.09,
+                11256
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                6680,
+                15.08,
+                11224
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                6648,
+                15.13,
+                11248
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 148,
+              "pathXZ": [
+                [
+                  6792,
+                  11344
+                ],
+                [
+                  6782,
+                  11328
+                ],
+                [
+                  6750,
+                  11304
+                ],
+                [
+                  6735,
+                  11279
+                ],
+                [
+                  6680,
+                  11256
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 187,
+              "pathXZ": [
+                [
+                  6792,
+                  11344
+                ],
+                [
+                  6782,
+                  11328
+                ],
+                [
+                  6727,
+                  11345
+                ],
+                [
+                  6711,
+                  11345
+                ],
+                [
+                  6693,
+                  11286
+                ],
+                [
+                  6680,
+                  11256
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                6688,
+                11352
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                6636,
+                11172
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "W",
+              "fromM": 11302,
+              "toM": 11322,
+              "object": "tenement_small"
+            },
+            {
+              "edge": "S",
+              "fromM": 6731,
+              "toM": 6749,
+              "object": "vor_apartment_high_2"
+            },
+            {
+              "edge": "S",
+              "fromM": 6687,
+              "toM": 6720,
+              "object": "vor_apartment_high_2"
+            },
+            {
+              "edge": "S",
+              "fromM": 6768,
+              "toM": 6784,
+              "object": "tenement_small"
+            },
+            {
+              "edge": "N",
+              "fromM": 6654,
+              "toM": 6676,
+              "object": "tenement_small"
+            },
+            {
+              "edge": "N",
+              "fromM": 6814,
+              "toM": 6838,
+              "object": "city_store_withstairs"
+            }
+          ]
+        }
+      ]
+    },
+    "Lantia": {
+      "rotation": "excluded",
+      "parent": {
+        "center": [
+          11012,
+          0,
+          1592
+        ],
+        "radius": 75
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 8,
+      "note": "Keep excluded. The 400 m selection radius surrounds thirteen high-altitude starts spanning only about 184 by 165 m. A terrain-height cut would put arrivals far below the playable surface.",
+      "stages": [],
+      "brief": [
+        "Keep excluded. The 400 m selection radius surrounds thirteen high-altitude starts spanning only about 184 by 165 m. A terrain-height cut would put arrivals far below the playable surface."
+      ]
+    },
+    "AthenaResearch": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4300,
+          0,
+          8128
+        ],
+        "radius": 242,
+        "xSize": 376,
+        "zSize": 304
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 28,
+      "brief": [
+        "Use the parallel research buildings to make a short cross-yard push and a sheltered return along the outer facade.",
+        "Bring the western entrance yard into play before the distant eastern industrial building.",
+        "Keep a continuous path around both ends of each selected block. Check underground access separately before opening any shaft."
+      ],
+      "fullOpens": 12,
+      "stages": [
+        {
+          "label": "Research courtyards",
+          "opens": 2,
+          "boundsXZ": [
+            4236,
+            8014,
+            4398,
+            8176
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4304,
+                77.78,
+                8096
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                4264,
+                77.59,
+                8096
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4280,
+                79.15,
+                8144
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                4344,
+                78.18,
+                8040
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                4368,
+                78.89,
+                8064
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                4384,
+                78.26,
+                8088
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 97,
+              "pathXZ": [
+                [
+                  4304,
+                  8096
+                ],
+                [
+                  4288,
+                  8087
+                ],
+                [
+                  4291,
+                  8072
+                ],
+                [
+                  4296,
+                  8064
+                ],
+                [
+                  4321,
+                  8053
+                ],
+                [
+                  4344,
+                  8040
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 166,
+              "pathXZ": [
+                [
+                  4304,
+                  8096
+                ],
+                [
+                  4324,
+                  8100
+                ],
+                [
+                  4374,
+                  8101
+                ],
+                [
+                  4395,
+                  8077
+                ],
+                [
+                  4392,
+                  8072
+                ],
+                [
+                  4372,
+                  8061
+                ],
+                [
+                  4357,
+                  8048
+                ],
+                [
+                  4344,
+                  8040
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                4324,
+                8176
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                4236,
+                8084
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "W",
+              "fromM": 8047,
+              "toM": 8076,
+              "object": "ari_p1_4"
+            },
+            {
+              "edge": "W",
+              "fromM": 8132,
+              "toM": 8170,
+              "object": "a1_entrance"
+            },
+            {
+              "edge": "W",
+              "fromM": 8099,
+              "toM": 8103,
+              "object": "zelezne_truby3"
+            },
+            {
+              "edge": "E",
+              "fromM": 8105,
+              "toM": 8112,
+              "object": "seb_near_fac9"
+            }
+          ]
+        },
+        {
+          "label": "Entrance yard",
+          "opens": 6,
+          "boundsXZ": [
+            4144,
+            8004,
+            4460,
+            8248
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4384,
+                78.26,
+                8088
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                4432,
+                79.12,
+                8080
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4384,
+                78.2,
+                8152
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                4272,
+                78.38,
+                8024
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                4336,
+                73.67,
+                8016
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                4240,
+                78.17,
+                8032
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 152,
+              "pathXZ": [
+                [
+                  4384,
+                  8088
+                ],
+                [
+                  4392,
+                  8083
+                ],
+                [
+                  4396,
+                  8077
+                ],
+                [
+                  4395,
+                  8076
+                ],
+                [
+                  4327,
+                  8050
+                ],
+                [
+                  4272,
+                  8024
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 174,
+              "pathXZ": [
+                [
+                  4384,
+                  8088
+                ],
+                [
+                  4374,
+                  8101
+                ],
+                [
+                  4312,
+                  8096
+                ],
+                [
+                  4288,
+                  8087
+                ],
+                [
+                  4291,
+                  8060
+                ],
+                [
+                  4289,
+                  8050
+                ],
+                [
+                  4280,
+                  8030
+                ],
+                [
+                  4272,
+                  8024
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                4172,
+                8248
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                4144,
+                8122
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "Hospital": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7296,
+          0,
+          7976
+        ],
+        "radius": 84
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 14,
+      "note": "Keep the hospital and office approaches together. Closing a street would funnel pushes into the same doors.",
+      "stages": [],
+      "brief": [
+        "Keep the hospital and office approaches together. Closing a street would funnel pushes into the same doors."
+      ]
+    },
+    "TaraHarbor": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7856,
+          0,
+          7680
+        ],
+        "radius": 200,
+        "xSize": 240,
+        "zSize": 320
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 27,
+      "brief": [
+        "Start on the landward sides of the two grey cement halls. One approach crosses the loading gap, the other follows the back lane.",
+        "Open the brick hall and dispatch yard next. Save the exposed pier and open shoreline for full population.",
+        "Never make the water a required escape. Check both sides of the loading doors from the quay."
+      ],
+      "fullOpens": 14,
+      "stages": [
+        {
+          "label": "Twin halls",
+          "opens": 2,
+          "boundsXZ": [
+            7780,
+            7618,
+            7924,
+            7696
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                7856,
+                9.71,
+                7624
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                7824,
+                10.09,
+                7624
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                7896,
+                9.53,
+                7624
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                7808,
+                10.71,
+                7688
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                7840,
+                9.73,
+                7688
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                7808,
+                10.4,
+                7656
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 94,
+              "pathXZ": [
+                [
+                  7856,
+                  7624
+                ],
+                [
+                  7852,
+                  7669
+                ],
+                [
+                  7845,
+                  7672
+                ],
+                [
+                  7843,
+                  7676
+                ],
+                [
+                  7808,
+                  7688
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 103,
+              "pathXZ": [
+                [
+                  7856,
+                  7624
+                ],
+                [
+                  7845,
+                  7625
+                ],
+                [
+                  7829,
+                  7622
+                ],
+                [
+                  7825,
+                  7628
+                ],
+                [
+                  7808,
+                  7640
+                ],
+                [
+                  7808,
+                  7688
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                7862,
+                7696
+              ]
+            },
+            {
+              "edge": "S",
+              "xz": [
+                7838,
+                7618
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        },
+        {
+          "label": "Dispatch quay",
+          "opens": 7,
+          "boundsXZ": [
+            7768,
+            7548,
+            7944,
+            7812
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                7808,
+                10.39,
+                7744
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                7816,
+                10.12,
+                7720
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                7832,
+                10.54,
+                7752
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                7840,
+                9.83,
+                7600
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                7800,
+                11.89,
+                7592
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                7792,
+                10.29,
+                7640
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 150,
+              "pathXZ": [
+                [
+                  7808,
+                  7744
+                ],
+                [
+                  7812,
+                  7728
+                ],
+                [
+                  7822,
+                  7632
+                ],
+                [
+                  7840,
+                  7600
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 185,
+              "pathXZ": [
+                [
+                  7808,
+                  7744
+                ],
+                [
+                  7840,
+                  7742
+                ],
+                [
+                  7850,
+                  7723
+                ],
+                [
+                  7864,
+                  7704
+                ],
+                [
+                  7852,
+                  7640
+                ],
+                [
+                  7850,
+                  7632
+                ],
+                [
+                  7845,
+                  7625
+                ],
+                [
+                  7840,
+                  7600
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                7796,
+                7812
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                7768,
+                7576
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "BK-L01": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4152,
+          0,
+          6648
+        ],
+        "radius": 84
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 14,
+      "note": "Keep the hill, buildings and heliport approach. The height change already separates the routes.",
+      "stages": [],
+      "brief": [
+        "Keep the hill, buildings and heliport approach. The height change already separates the routes."
+      ]
+    },
+    "BK-L02": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          3424,
+          0,
+          6720
+        ],
+        "radius": 78
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 13,
+      "note": "Keep both building groups and the fuel stop. They offer opposing starts and a cross-yard fight.",
+      "stages": [],
+      "brief": [
+        "Keep both building groups and the fuel stop. They offer opposing starts and a cross-yard fight."
+      ]
+    },
+    "VorkutaRefugeeCamp": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7320,
+          0,
+          10528
+        ],
+        "radius": 88
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 15,
+      "note": "Keep the tent rows and fortified nest together. The outside route is the counter to holding the nest.",
+      "stages": [],
+      "brief": [
+        "Keep the tent rows and fortified nest together. The outside route is the counter to holding the nest."
+      ]
+    },
+    "Jalovisko": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          8196,
+          0,
+          10756
+        ],
+        "radius": 234,
+        "xSize": 296,
+        "zSize": 360
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 28,
+      "brief": [
+        "Use the cowshed and silos as the centre of the fight. Let players choose the short shed-end crossing or the wider farmyard route.",
+        "Add the southern barn and the ruined houses before admitting the open fields.",
+        "Walk the farm fence. Two clear ways across it matter more here than a perfectly rectangular boundary."
+      ],
+      "fullOpens": 12,
+      "stages": [
+        {
+          "label": "Dairy yard",
+          "opens": 2,
+          "boundsXZ": [
+            8132,
+            10756,
+            8290,
+            10894
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                8192,
+                15.24,
+                10872
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                8160,
+                15.28,
+                10864
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                8144,
+                15.28,
+                10888
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                8208,
+                14.97,
+                10784
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                8232,
+                15.13,
+                10824
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                8256,
+                15.13,
+                10808
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 96,
+              "pathXZ": [
+                [
+                  8192,
+                  10872
+                ],
+                [
+                  8205,
+                  10862
+                ],
+                [
+                  8206,
+                  10808
+                ],
+                [
+                  8209,
+                  10803
+                ],
+                [
+                  8208,
+                  10784
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 124,
+              "pathXZ": [
+                [
+                  8192,
+                  10872
+                ],
+                [
+                  8164,
+                  10829
+                ],
+                [
+                  8160,
+                  10826
+                ],
+                [
+                  8160,
+                  10816
+                ],
+                [
+                  8208,
+                  10784
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "S",
+              "xz": [
+                8178,
+                10756
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                8290,
+                10808
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "W",
+              "fromM": 10838,
+              "toM": 10852,
+              "object": "house_2w04"
+            },
+            {
+              "edge": "S",
+              "fromM": 8140,
+              "toM": 8156,
+              "object": "farm_watertower"
+            }
+          ]
+        },
+        {
+          "label": "Barn circuit",
+          "opens": 6,
+          "boundsXZ": [
+            8076,
+            10608,
+            8314,
+            10906
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                8240,
+                14.99,
+                10640
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                8184,
+                15.09,
+                10640
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                8264,
+                15.44,
+                10672
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                8104,
+                16.86,
+                10648
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                8136,
+                15.09,
+                10632
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                8144,
+                15.86,
+                10712
+              ],
+              "source": "survey",
+              "coverDirections": 3
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 150,
+              "pathXZ": [
+                [
+                  8240,
+                  10640
+                ],
+                [
+                  8225,
+                  10629
+                ],
+                [
+                  8132,
+                  10646
+                ],
+                [
+                  8120,
+                  10652
+                ],
+                [
+                  8103,
+                  10654
+                ],
+                [
+                  8104,
+                  10648
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 179,
+              "pathXZ": [
+                [
+                  8240,
+                  10640
+                ],
+                [
+                  8225,
+                  10629
+                ],
+                [
+                  8205,
+                  10638
+                ],
+                [
+                  8163,
+                  10681
+                ],
+                [
+                  8152,
+                  10688
+                ],
+                [
+                  8103,
+                  10654
+                ],
+                [
+                  8104,
+                  10648
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                8104,
+                10906
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                8076,
+                10666
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "E",
+              "fromM": 10717,
+              "toM": 10725,
+              "object": "ruin_housesmall1_noivy_half"
+            }
+          ]
+        }
+      ]
+    },
+    "SebjanRefugeeCamp": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          5168,
+          0,
+          8976
+        ],
+        "radius": 76
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 13,
+      "note": "Keep the tents and west nest. A smaller ring would push both sides onto the same tent openings.",
+      "stages": [],
+      "brief": [
+        "Keep the tents and west nest. A smaller ring would push both sides onto the same tent openings."
+      ]
+    },
+    "Lubjansk": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4456,
+          0,
+          11240
+        ],
+        "radius": 76
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 13,
+      "note": "Keep the warehouse, factory and heliport approaches. Water already takes away part of the circle.",
+      "stages": [],
+      "brief": [
+        "Keep the warehouse, factory and heliport approaches. Water already takes away part of the circle."
+      ]
+    },
+    "SebjanDam": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          5732,
+          0,
+          9852
+        ],
+        "radius": 109,
+        "xSize": 168,
+        "zSize": 136
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 14,
+      "brief": [
+        "Keep the first fight on the southern bank around the works building. Use its two sides for the loop.",
+        "Open the dam crossing and the northern bank together. A half-open bridge would leave one way in and out.",
+        "Check the river edge in both directions. No small-layout spawn should rely on swimming or a bridge crossing."
+      ],
+      "fullOpens": 6,
+      "stages": [
+        {
+          "label": "South works",
+          "opens": 2,
+          "boundsXZ": [
+            5676,
+            9810,
+            5784,
+            9888
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                5776,
+                22.55,
+                9880
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                5776,
+                22.31,
+                9840
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                5752,
+                21.99,
+                9872
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                5704,
+                21.99,
+                9832
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                5712,
+                21.91,
+                9864
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                5736,
+                22.86,
+                9816
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 92,
+              "pathXZ": [
+                [
+                  5776,
+                  9880
+                ],
+                [
+                  5752,
+                  9857
+                ],
+                [
+                  5743,
+                  9853
+                ],
+                [
+                  5736,
+                  9841
+                ],
+                [
+                  5710,
+                  9830
+                ],
+                [
+                  5704,
+                  9832
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 139,
+              "pathXZ": [
+                [
+                  5776,
+                  9880
+                ],
+                [
+                  5776,
+                  9816
+                ],
+                [
+                  5749,
+                  9818
+                ],
+                [
+                  5728,
+                  9828
+                ],
+                [
+                  5704,
+                  9832
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "W",
+              "xz": [
+                5676,
+                9844
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                5784,
+                9856
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "S",
+              "fromM": 5760,
+              "toM": 5771,
+              "object": "mil_barracks_round"
+            }
+          ]
+        }
+      ]
+    },
+    "TaraFactory": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7656,
+          0,
+          8752
+        ],
+        "radius": 73
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 12,
+      "note": "Keep the construction building and workshops. The crane and upper levels need a ground flank.",
+      "stages": [],
+      "brief": [
+        "Keep the construction building and workshops. The crane and upper levels need a ground flank."
+      ]
+    },
+    "Norinsk": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          3888,
+          0,
+          7508
+        ],
+        "radius": 190,
+        "xSize": 256,
+        "zSize": 280
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 23,
+      "brief": [
+        "Start at the southwest workshops. Fight across the hall ends, with a longer wrap on the downhill side.",
+        "Open the factory street toward the construction end, then the whole industrial strip.",
+        "Keep upper-floor views off both spawn approaches. Test each end of the street with a scoped rifle."
+      ],
+      "fullOpens": 12,
+      "stages": [
+        {
+          "label": "West works",
+          "opens": 2,
+          "boundsXZ": [
+            3798,
+            7414,
+            3918,
+            7536
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                3888,
+                53.13,
+                7528
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                3880,
+                53.08,
+                7496
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                3856,
+                53.08,
+                7496
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                3896,
+                53.08,
+                7440
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                3872,
+                53.08,
+                7464
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                3904,
+                53.08,
+                7464
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 97,
+              "pathXZ": [
+                [
+                  3888,
+                  7528
+                ],
+                [
+                  3888,
+                  7484
+                ],
+                [
+                  3905,
+                  7468
+                ],
+                [
+                  3896,
+                  7440
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 137,
+              "pathXZ": [
+                [
+                  3888,
+                  7528
+                ],
+                [
+                  3878,
+                  7516
+                ],
+                [
+                  3863,
+                  7503
+                ],
+                [
+                  3850,
+                  7484
+                ],
+                [
+                  3848,
+                  7464
+                ],
+                [
+                  3868,
+                  7452
+                ],
+                [
+                  3896,
+                  7446
+                ],
+                [
+                  3896,
+                  7440
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                3826,
+                7536
+              ]
+            },
+            {
+              "edge": "S",
+              "xz": [
+                3826,
+                7414
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "E",
+              "fromM": 7463,
+              "toM": 7507,
+              "object": "nor_fac1"
+            }
+          ]
+        },
+        {
+          "label": "Factory street",
+          "opens": 6,
+          "boundsXZ": [
+            3792,
+            7396,
+            3984,
+            7618
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                3936,
+                53.08,
+                7600
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                3976,
+                53.08,
+                7592
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                3928,
+                53.08,
+                7552
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                3920,
+                53.07,
+                7472
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                3880,
+                53.08,
+                7496
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                3952,
+                53.08,
+                7512
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 150,
+              "pathXZ": [
+                [
+                  3936,
+                  7600
+                ],
+                [
+                  3921,
+                  7578
+                ],
+                [
+                  3920,
+                  7540
+                ],
+                [
+                  3944,
+                  7516
+                ],
+                [
+                  3944,
+                  7505
+                ],
+                [
+                  3920,
+                  7472
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 185,
+              "pathXZ": [
+                [
+                  3936,
+                  7600
+                ],
+                [
+                  3880,
+                  7513
+                ],
+                [
+                  3880,
+                  7496
+                ],
+                [
+                  3888,
+                  7484
+                ],
+                [
+                  3905,
+                  7468
+                ],
+                [
+                  3907,
+                  7460
+                ],
+                [
+                  3920,
+                  7472
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                3820,
+                7618
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                3792,
+                7448
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "E",
+              "fromM": 7583,
+              "toM": 7593,
+              "object": "nor_crane_big"
+            },
+            {
+              "edge": "E",
+              "fromM": 7571,
+              "toM": 7599,
+              "object": "nor_wip"
+            },
+            {
+              "edge": "N",
+              "fromM": 3948,
+              "toM": 3952,
+              "object": "zelezne_truby3"
+            }
+          ]
+        }
+      ]
+    },
+    "Warehouses": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4696,
+          0,
+          8920
+        ],
+        "radius": 56
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 9,
+      "note": "Keep the sheds as a single short-range layout. Its five-player cap is a better limit than another wall.",
+      "stages": [],
+      "brief": [
+        "Keep the sheds as a single short-range layout. Its five-player cap is a better limit than another wall."
+      ]
+    },
+    "BK-T08": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          3944,
+          0,
+          10000
+        ],
+        "radius": 73
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 12,
+      "note": "Keep the rock pockets and their outside approaches. Cutting a circle through the rocks would remove cover unpredictably.",
+      "stages": [],
+      "brief": [
+        "Keep the rock pockets and their outside approaches. Cutting a circle through the rocks would remove cover unpredictably."
+      ]
+    },
+    "Athena2": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4985,
+          0,
+          6618
+        ],
+        "radius": 48
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 8,
+      "note": "Keep the stacked basement levels together. Horizontal distance understates the fight around the stairs.",
+      "stages": [],
+      "brief": [
+        "Keep the stacked basement levels together. Horizontal distance understates the fight around the stairs."
+      ]
+    },
+    "BK-M06": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4840,
+          0,
+          10840
+        ],
+        "radius": 82
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 14,
+      "note": "Keep the barracks row and the fuel-side bypass so a player holding the row can be flanked.",
+      "stages": [],
+      "brief": [
+        "Keep the barracks row and the fuel-side bypass so a player holding the row can be flanked."
+      ]
+    },
+    "ChemicalFactory": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          6480,
+          0,
+          9304
+        ],
+        "radius": 77
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 13,
+      "note": "Keep the tanks and loading hall together. This is already the tight industrial alternative to Airfield.",
+      "stages": [],
+      "brief": [
+        "Keep the tanks and loading hall together. This is already the tight industrial alternative to Airfield."
+      ]
+    },
+    "SebjanFactory": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          5812,
+          0,
+          8668
+        ],
+        "radius": 137,
+        "xSize": 216,
+        "zSize": 168
+      },
+      "existingMin": 4,
+      "existingMax": 0,
+      "authoredSpawns": 18,
+      "brief": [
+        "Keep the main factory, the adjoining shed and the yard between them together. Use the tank side as the longer return.",
+        "Open the northern tracks and outer approaches as a single expansion.",
+        "The arena has extra placed props. Walk the tank-side route with all of them loaded before placing a blocker."
+      ],
+      "fullOpens": 7,
+      "stages": [
+        {
+          "label": "Factory courts",
+          "opens": 2,
+          "boundsXZ": [
+            5734,
+            8614,
+            5888,
+            8722
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                5776,
+                50.95,
+                8696
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                5808,
+                50.95,
+                8696
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                5744,
+                51.33,
+                8712
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                5792,
+                50.95,
+                8624
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                5760,
+                50.95,
+                8648
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                5816,
+                50.95,
+                8656
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 98,
+              "pathXZ": [
+                [
+                  5776,
+                  8696
+                ],
+                [
+                  5768,
+                  8696
+                ],
+                [
+                  5753,
+                  8679
+                ],
+                [
+                  5792,
+                  8624
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 137,
+              "pathXZ": [
+                [
+                  5776,
+                  8696
+                ],
+                [
+                  5811,
+                  8686
+                ],
+                [
+                  5815,
+                  8682
+                ],
+                [
+                  5817,
+                  8668
+                ],
+                [
+                  5830,
+                  8648
+                ],
+                [
+                  5829,
+                  8628
+                ],
+                [
+                  5792,
+                  8624
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "S",
+              "xz": [
+                5762,
+                8614
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                5888,
+                8642
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "BrenskRailwayStation": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4852,
+          0,
+          6192
+        ],
+        "radius": 128,
+        "xSize": 168,
+        "zSize": 192
+      },
+      "existingMin": 4,
+      "existingMax": 0,
+      "authoredSpawns": 16,
+      "brief": [
+        "Centre the small fight on the freight building and sidings. Keep a trackside dash and a building-side flank.",
+        "Open the southern fuel stop and bridge approach when the yard gets crowded.",
+        "Test whether a player on the tracks can watch both entrances. Give the losing side room to turn away."
+      ],
+      "fullOpens": 7,
+      "stages": [
+        {
+          "label": "Freight yard",
+          "opens": 2,
+          "boundsXZ": [
+            4794,
+            6122,
+            4908,
+            6258
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4840,
+                41.08,
+                6232
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                4808,
+                40.99,
+                6232
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4832,
+                41.08,
+                6200
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                4872,
+                41.08,
+                6144
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                4840,
+                41.08,
+                6160
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                4896,
+                41.08,
+                6128
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 95,
+              "pathXZ": [
+                [
+                  4840,
+                  6232
+                ],
+                [
+                  4850,
+                  6202
+                ],
+                [
+                  4855,
+                  6172
+                ],
+                [
+                  4872,
+                  6144
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 134,
+              "pathXZ": [
+                [
+                  4840,
+                  6232
+                ],
+                [
+                  4858,
+                  6213
+                ],
+                [
+                  4896,
+                  6208
+                ],
+                [
+                  4888,
+                  6173
+                ],
+                [
+                  4872,
+                  6144
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "W",
+              "xz": [
+                4794,
+                6150
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                4908,
+                6204
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "BK-L16": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          5988,
+          0,
+          6648
+        ],
+        "radius": 125,
+        "xSize": 136,
+        "zSize": 208
+      },
+      "existingMin": 4,
+      "existingMax": 0,
+      "authoredSpawns": 17,
+      "brief": [
+        "Keep the barracks row. Use both sides of the buildings and cut the empty perimeter approach.",
+        "Open the outer patrol ring so the next players can work around the watchtowers.",
+        "Check the ends of the barracks lane from the towers. Never close the only cross-gap behind a spawn."
+      ],
+      "fullOpens": 6,
+      "stages": [
+        {
+          "label": "Barracks lane",
+          "opens": 2,
+          "boundsXZ": [
+            5946,
+            6570,
+            6026,
+            6720
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                5984,
+                20.29,
+                6576
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                5992,
+                20.21,
+                6616
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                6016,
+                19.79,
+                6576
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                5960,
+                16.89,
+                6664
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                5960,
+                13.69,
+                6696
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                5992,
+                13.46,
+                6688
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 94,
+              "pathXZ": [
+                [
+                  5984,
+                  6576
+                ],
+                [
+                  5972,
+                  6588
+                ],
+                [
+                  5969,
+                  6594
+                ],
+                [
+                  5960,
+                  6664
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 129,
+              "pathXZ": [
+                [
+                  5984,
+                  6576
+                ],
+                [
+                  6016,
+                  6616
+                ],
+                [
+                  6006,
+                  6629
+                ],
+                [
+                  5965,
+                  6650
+                ],
+                [
+                  5962,
+                  6653
+                ],
+                [
+                  5960,
+                  6664
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "N",
+              "xz": [
+                5998,
+                6720
+              ]
+            },
+            {
+              "edge": "W",
+              "xz": [
+                5946,
+                6610
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "Sawmill": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7048,
+          0,
+          5776
+        ],
+        "radius": 120,
+        "xSize": 192,
+        "zSize": 144
+      },
+      "existingMin": 4,
+      "existingMax": 0,
+      "authoredSpawns": 16,
+      "brief": [
+        "Fight between the sawmill and quarry sheds. Give each squad a near shed corner and an outside approach.",
+        "Open the rail side and perimeter together. The track is a good long lane once there are enough people to contest it.",
+        "Check sightlines under stacked timber and through shed openings. A shed footprint can offer little protection."
+      ],
+      "fullOpens": 7,
+      "stages": [
+        {
+          "label": "Mill yard",
+          "opens": 2,
+          "boundsXZ": [
+            6982,
+            5734,
+            7116,
+            5820
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                7072,
+                40.0,
+                5800
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                7064,
+                40.0,
+                5776
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                7040,
+                40.04,
+                5792
+              ],
+              "source": "survey",
+              "coverDirections": 3
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                7000,
+                40.33,
+                5752
+              ],
+              "source": "survey",
+              "coverDirections": 3
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                7008,
+                40.28,
+                5800
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                6992,
+                40.26,
+                5776
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 95,
+              "pathXZ": [
+                [
+                  7072,
+                  5800
+                ],
+                [
+                  7052,
+                  5804
+                ],
+                [
+                  7008,
+                  5764
+                ],
+                [
+                  7000,
+                  5752
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 122,
+              "pathXZ": [
+                [
+                  7072,
+                  5800
+                ],
+                [
+                  7067,
+                  5784
+                ],
+                [
+                  7064,
+                  5744
+                ],
+                [
+                  7008,
+                  5748
+                ],
+                [
+                  7000,
+                  5752
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "S",
+              "xz": [
+                7010,
+                5734
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                7116,
+                5792
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": []
+        }
+      ]
+    },
+    "Brensk": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4312,
+          0,
+          4792
+        ],
+        "radius": 83
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 14,
+      "note": "Keep the houses on both sides of the village approach. Shrinking further would expose the few routes between them.",
+      "stages": [],
+      "brief": [
+        "Keep the houses on both sides of the village approach. Shrinking further would expose the few routes between them."
+      ]
+    },
+    "TaraRailwayStation": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7656,
+          0,
+          7440
+        ],
+        "radius": 93
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 16,
+      "note": "Keep the track and workshop approaches together. The steep elevation spread makes this a poor candidate for a smaller flat box.",
+      "stages": [],
+      "brief": [
+        "Keep the track and workshop approaches together. The steep elevation spread makes this a poor candidate for a smaller flat box."
+      ]
+    },
+    "Tara": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          7256,
+          0,
+          7048
+        ],
+        "radius": 84
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 14,
+      "note": "Keep the ruin, workshops and uphill retreat.",
+      "stages": [],
+      "brief": [
+        "Keep the ruin, workshops and uphill retreat."
+      ]
+    },
+    "BK-T07": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4408,
+          0,
+          10744
+        ],
+        "radius": 77
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 13,
+      "note": "Keep the barracks and guardhouse together. A split would turn an outside flank into a single doorway.",
+      "stages": [],
+      "brief": [
+        "Keep the barracks and guardhouse together. A split would turn an outside flank into a single doorway."
+      ]
+    },
+    "Alakit": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          5784,
+          0,
+          10784
+        ],
+        "radius": 88
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 15,
+      "note": "Keep the huts, repair centre and ruined-house lanes. They already give a five-player round several short fights.",
+      "stages": [],
+      "brief": [
+        "Keep the huts, repair centre and ruined-house lanes. They already give a five-player round several short fights."
+      ]
+    },
+    "School": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          6818,
+          0,
+          11226
+        ],
+        "radius": 48
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 8,
+      "note": "Keep the building and its outside wrap. Fix crowded spawn pairs before experimenting with a smaller perimeter.",
+      "stages": [],
+      "brief": [
+        "Keep the building and its outside wrap. Fix crowded spawn pairs before experimenting with a smaller perimeter."
+      ]
+    },
+    "Uranium": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          4864,
+          0,
+          8012
+        ],
+        "radius": 201,
+        "xSize": 288,
+        "zSize": 280
+      },
+      "existingMin": 6,
+      "existingMax": 0,
+      "authoredSpawns": 24,
+      "brief": [
+        "Keep the west workshops and their shared yard. Make the sheds break sight between the two arrival ends.",
+        "Open the processing strip before the east plant. Avoid making players cross the full industrial rectangle for one opponent.",
+        "Use the mine fences as edges where possible. Inspect rail gaps and deployed gates with two players moving opposite ways."
+      ],
+      "fullOpens": 12,
+      "stages": [
+        {
+          "label": "West workshops",
+          "opens": 2,
+          "boundsXZ": [
+            4758,
+            8008,
+            4904,
+            8098
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4816,
+                50.08,
+                8016
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                4848,
+                50.08,
+                8024
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4896,
+                50.08,
+                8016
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                4792,
+                50.08,
+                8064
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                4824,
+                50.08,
+                8072
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                4768,
+                50.08,
+                8056
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 96,
+              "pathXZ": [
+                [
+                  4816,
+                  8016
+                ],
+                [
+                  4781,
+                  8022
+                ],
+                [
+                  4769,
+                  8036
+                ],
+                [
+                  4769,
+                  8048
+                ],
+                [
+                  4790,
+                  8059
+                ],
+                [
+                  4792,
+                  8064
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 157,
+              "pathXZ": [
+                [
+                  4816,
+                  8016
+                ],
+                [
+                  4838,
+                  8015
+                ],
+                [
+                  4845,
+                  8018
+                ],
+                [
+                  4853,
+                  8026
+                ],
+                [
+                  4858,
+                  8041
+                ],
+                [
+                  4858,
+                  8054
+                ],
+                [
+                  4854,
+                  8059
+                ],
+                [
+                  4853,
+                  8070
+                ],
+                [
+                  4840,
+                  8080
+                ],
+                [
+                  4823,
+                  8076
+                ],
+                [
+                  4817,
+                  8067
+                ],
+                [
+                  4792,
+                  8064
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "S",
+              "xz": [
+                4786,
+                8008
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                4904,
+                8054
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "W",
+              "fromM": 8029,
+              "toM": 8033,
+              "object": "seb_near_fac8_tubes"
+            },
+            {
+              "edge": "E",
+              "fromM": 8044,
+              "toM": 8051,
+              "object": "rubble_dirtpile_large"
+            }
+          ]
+        },
+        {
+          "label": "Processing yard",
+          "opens": 6,
+          "boundsXZ": [
+            4746,
+            7898,
+            4978,
+            8122
+          ],
+          "spawns": [
+            {
+              "id": "A1",
+              "xyz": [
+                4928,
+                49.55,
+                8080
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A2",
+              "xyz": [
+                4944,
+                40.76,
+                8112
+              ],
+              "source": "survey",
+              "coverDirections": 4
+            },
+            {
+              "id": "A3",
+              "xyz": [
+                4824,
+                50.08,
+                8072
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B1",
+              "xyz": [
+                4920,
+                50.08,
+                7976
+              ],
+              "source": "survey",
+              "coverDirections": 5
+            },
+            {
+              "id": "B2",
+              "xyz": [
+                4920,
+                50.08,
+                7944
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            },
+            {
+              "id": "B3",
+              "xyz": [
+                4888,
+                50.08,
+                7928
+              ],
+              "source": "survey",
+              "coverDirections": 6
+            }
+          ],
+          "routes": [
+            {
+              "via": "direct",
+              "lengthM": 150,
+              "pathXZ": [
+                [
+                  4928,
+                  8080
+                ],
+                [
+                  4910,
+                  8080
+                ],
+                [
+                  4904,
+                  8078
+                ],
+                [
+                  4905,
+                  8060
+                ],
+                [
+                  4914,
+                  8014
+                ],
+                [
+                  4900,
+                  8000
+                ],
+                [
+                  4896,
+                  7990
+                ],
+                [
+                  4897,
+                  7984
+                ],
+                [
+                  4920,
+                  7976
+                ]
+              ]
+            },
+            {
+              "via": "flank",
+              "lengthM": 157,
+              "pathXZ": [
+                [
+                  4928,
+                  8080
+                ],
+                [
+                  4950,
+                  8074
+                ],
+                [
+                  4968,
+                  8056
+                ],
+                [
+                  4968,
+                  8037
+                ],
+                [
+                  4965,
+                  8016
+                ],
+                [
+                  4957,
+                  8000
+                ],
+                [
+                  4955,
+                  7986
+                ],
+                [
+                  4920,
+                  7976
+                ]
+              ]
+            }
+          ],
+          "openings": [
+            {
+              "edge": "W",
+              "xz": [
+                4746,
+                7986
+              ]
+            },
+            {
+              "edge": "E",
+              "xz": [
+                4978,
+                7998
+              ]
+            }
+          ],
+          "inspectBeforeWallPlacement": [
+            {
+              "edge": "W",
+              "fromM": 7997,
+              "toM": 8041,
+              "object": "cementworks_expeditiona"
+            },
+            {
+              "edge": "E",
+              "fromM": 7908,
+              "toM": 7940,
+              "object": "seb_near_fac3b"
+            },
+            {
+              "edge": "E",
+              "fromM": 7943,
+              "toM": 7975,
+              "object": "seb_near_fac7"
+            }
+          ]
+        }
+      ]
+    },
+    "Oilrig": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          11902,
+          0,
+          7531
+        ],
+        "radius": 49
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 8,
+      "note": "Keep the whole platform. The sea, ladders and deck edges already confine movement. A cross-deck wall could trap players at a ladder head.",
+      "stages": [],
+      "brief": [
+        "Keep the whole platform. The sea, ladders and deck edges already confine movement. A cross-deck wall could trap players at a ladder head."
+      ]
+    },
+    "A3": {
+      "rotation": "active",
+      "parent": {
+        "center": [
+          3010,
+          99,
+          6403
+        ],
+        "radius": 90
+      },
+      "existingMin": 0,
+      "existingMax": 0,
+      "authoredSpawns": 16,
+      "note": "Keep the vertical arena intact for the first release. A possible small variant is the expedition level, using its five authored starts near Y=115 m. Open the offices near Y=99 m next, then the tube and lower tunnels. Require two independent return paths on foot before accepting either floor cut. A surface-height wall would miss the bunker.",
+      "stages": [],
+      "brief": [
+        "Keep the vertical arena intact for the first release. A possible small variant is the expedition level, using its five authored starts near Y=115 m. Open the offices near Y=99 m next, then the tube and lower tunnels. Require two independent return paths on foot before accepting either floor cut. A surface-height wall would miss the bunker."
+      ]
+    }
+  },
+  "openings": "Each proposed opening was sampled along three parallel lines 1.5 m apart across 14 m of ground, using walkable navigation and waist-height collision. Physical width, overhead clearance and passage with barriers deployed still need an on-foot check.",
+  "wallPlacement": "Bounds are a playable envelope. Inspect flagged projected building spans before placing physical wall segments. Intervals on N/S use world X; intervals on E/W use world Z. Use existing solid walls where possible, then test doors, windows, roofs and vaulting."
+}

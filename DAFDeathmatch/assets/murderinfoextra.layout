@@ -1,0 +1,61 @@
+WrapSpacerWidgetClass MurderInfoWrap {
+ color 0.0120 0.0190 0.0270 0.9000
+ halign right_ref
+ size 300 30
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ "Size To Content H" 1
+ Padding 8
+ Margin 0
+ style Colorable
+ content_halign right
+ {
+  TextWidgetClass DeathMsg {
+   ignorepointer 1
+   size 1 28
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   userID 796
+   "exact text" 0
+   color 0.7600 0.7900 0.8200 1
+   text_proportion 0.72
+   "size to text h" 1
+   "size to text v" 0
+   "text halign" center
+   "text valign" center
+  }
+  TextWidgetClass TargetName {
+   ignorepointer 1
+   color 0.9255 0.3608 0.3333 1
+   size 1 28
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   userID 796
+   "exact text" 0
+   text_proportion 0.72
+   "size to text h" 1
+   "size to text v" 0
+   "text halign" center
+   "text valign" center
+  }
+  GridSpacerWidgetClass Accent {
+   ignorepointer 1
+   visible 1
+   color 0.1059 0.7059 0.7882 1
+   size 4 30
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   Columns 1
+   Rows 1
+  }
+ }
+}

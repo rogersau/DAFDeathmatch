@@ -1,0 +1,27 @@
+FrameWidgetClass GunGameTierPopupRoot {
+ ignorepointer 1
+ position 0 84
+ size 620 104
+ halign center_ref
+ valign center_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ {
+  GridSpacerWidgetClass Shadow { ignorepointer 1 color 0 0 0 0.3200 position 5 5 size 610 94 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass Surface { ignorepointer 1 color 0.0120 0.0190 0.0270 0.9000 position 5 0 size 610 94 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  GridSpacerWidgetClass TopAccent { ignorepointer 1 color 0.9255 0.8235 0.3137 1 position 5 0 size 610 4 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  TextWidgetClass GunGameTierTitle {
+   ignorepointer 1 color 0.9255 0.8235 0.3137 1 position 20 12 size 580 27
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "WEAPON ADVANCED"
+   "exact text" 1 "exact text size" 19 "text halign" center "text valign" center
+  }
+  GridSpacerWidgetClass Divider { ignorepointer 1 color 1 1 1 0.1300 position 80 43 size 460 1 hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 style Colorable Columns 1 Rows 1 }
+  TextWidgetClass GunGameTierDetail {
+   ignorepointer 1 color 1 1 1 1 position 20 48 size 580 36
+   hexactpos 1 vexactpos 1 hexactsize 1 vexactsize 1 text "TIER 2/10 / CZ61"
+   "exact text" 1 "exact text size" 25 "text halign" center "text valign" center
+  }
+ }
+}

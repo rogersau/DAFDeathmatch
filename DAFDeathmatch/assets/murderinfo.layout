@@ -1,0 +1,162 @@
+WrapSpacerWidgetClass MurderInfoWrap {
+ clipchildren 1
+ color 1 1 1 0
+ size 1500 42
+ halign right_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ style Colorable
+ Padding 0
+ Margin 0
+ "Size To Content H" 1
+ content_halign right
+ {
+  GridSpacerWidgetClass Background {
+   clipchildren 1
+   color 0.0120 0.0190 0.0270 0.9000
+   size 1500 40
+   halign right_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Colorable
+   Padding 0
+   Margin 0
+   "Size To Content H" 1
+   "Size To Content V" 1
+   content_halign right
+   Columns 10
+   Rows 1
+   {
+    FrameWidgetClass padding1 {
+     ignorepointer 1
+     position 10 10
+     size 10 1
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 0
+    }
+    TextWidgetClass MurderName {
+     ignorepointer 1
+	 position 0 0
+     color 0.1059 0.7059 0.7882 1
+     size 0.966 39
+     halign right_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 1
+     userID 799
+     "exact text" 0
+     text_proportion 0.76
+     "size to text h" 1
+     "size to text v" 0
+     "text halign" center
+     "text valign" center
+    }
+    PanelWidgetClass WeaponWrap {
+     ignorepointer 1
+     position 0 0
+     size 106 38
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     {
+      ItemPreviewWidgetClass MurderWeapon {
+       ignorepointer 1
+       position 8 5
+       size 106 30
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       userID 798
+      }
+     }
+    }
+    TextWidgetClass KillDst {
+     ignorepointer 1
+     position 0 0
+     color 0.7200 0.7600 0.8000 1
+     size 72 39
+     hexactpos 0
+     vexactpos 0
+     hexactsize 1
+     vexactsize 1
+     userID 797
+     text_proportion 0.58
+     "text halign" center
+     "text valign" center
+    }
+    FrameWidgetClass HeadshotSlot {
+     visible 0
+     ignorepointer 1
+     size 26 40
+     hexactsize 1
+     vexactsize 1
+     {
+      ImageWidgetClass HeadshotIcon {
+       ignorepointer 1
+       color 0.9255 0.8235 0.3137 1
+       size 26 26
+       valign center_ref
+       hexactsize 1
+       vexactsize 1
+       fixaspect fixwidth
+       image0 "DAFDeathmatch/assets/icons/headshot.paa"
+       mode blend
+       "src alpha" 1
+       stretch 1
+       "clamp mode" clamp
+       filter 1
+       nocache 0
+      }
+     }
+    }
+    TextWidgetClass TargetName {
+     ignorepointer 1
+     color 0.9255 0.3608 0.3333 1
+     size 446 39
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     userID 796
+     "exact text" 0
+     text_proportion 0.76
+     "size to text h" 1
+     "size to text v" 0
+     "text halign" center
+     "text valign" center
+    }
+    FrameWidgetClass padding0 {
+     ignorepointer 1
+     position 10 10
+     size 15 1
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 0
+    }
+    GridSpacerWidgetClass Accent {
+     ignorepointer 1
+     visible 1
+     color 0.1059 0.7059 0.7882 1
+     size 4 40
+     hexactsize 1
+     vexactsize 1
+     style Colorable
+     Padding 0
+     Margin 0
+     Columns 1
+     Rows 1
+    }
+   }
+  }
+ }
+}
